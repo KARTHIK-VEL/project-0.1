@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kongu Engineering College - Erode</title>
+    <meta name="description" content="Kongu Engineering College, Erode. Learning Beyond Limits. Explore our world-class campus, cutting-edge departments, and vibrant student life.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons for Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <img src="assets/images/kec_logo.png" alt="KEC Logo" class="nav__logo-img">
+                <span class="nav__logo-text">KEC Erode</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About Us</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#departments" class="nav__link">Departments</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#admissions" class="nav__link">Admissions</a>
+                    </li>
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class='bx bx-x'></i>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <a href="#apply" class="btn btn--primary nav__btn">Apply Now</a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__bg-container">
+                <div class="hero__overlay"></div>
+                <img src="assets/images/kec_campus.png" alt="KEC Campus" class="hero__bg">
+            </div>
+            
+            <div class="hero__container container grid">
+                <div class="hero__data reveal">
+                    <span class="hero__subtitle">Kongu Engineering College</span>
+                    <h1 class="hero__title">
+                        Learning <br>
+                        Beyond <span class="text-gradient">Limits</span>
+                    </h1>
+                    <p class="hero__description">
+                        Empowering future leaders with world-class technical education, cutting-edge research facilities, and a vibrant campus ecosystem in the heart of Erode.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#departments" class="btn btn--primary">Explore Programs</a>
+                        <a href="#tour" class="btn btn--secondary">
+                            <i class='bx bx-play-circle'></i> Virtual Campus Tour
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero__stats glass-card reveal delay-1">
+                    <div class="stat__item">
+                        <h3 class="stat__number">35+</h3>
+                        <p class="stat__text">Years of Excellence</p>
+                    </div>
+                    <div class="stat__item">
+                        <h3 class="stat__number">14+</h3>
+                        <p class="stat__text">UG Programmes</p>
+                    </div>
+                    <div class="stat__item">
+                        <h3 class="stat__number">100%</h3>
+                        <p class="stat__text">Placement Support</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__data reveal">
+                    <h2 class="section__title">Transforming Potential <br> Into <span class="text-gradient">Professional Excellence</span></h2>
+                    <p class="about__description">
+                        Kongu Engineering College, established in 1984, stands as a premier institution affiliated to Anna University. Located in a sprawling, lush green campus, we blend rigorous academic programs with state-of-the-art infrastructure. Our focus goes beyond the curriculum, nurturing innovation, research, and holistic development to prepare students for the global challenges of tomorrow.
+                    </p>
+                    
+                    <ul class="about__list">
+                        <li class="about__list-item">
+                            <i class='bx bxs-check-circle'></i> NAAC 'A++' Grade Accredited
+                        </li>
+                        <li class="about__list-item">
+                            <i class='bx bxs-check-circle'></i> Ranked Among Top Institutions in NIRF
+                        </li>
+                        <li class="about__list-item">
+                            <i class='bx bxs-check-circle'></i> Advanced Research Centers & Technology Business Incubator
+                        </li>
+                    </ul>
+                    
+                    <a href="#read-more" class="btn btn--outline">Discover Our Journey</a>
+                </div>
+                <div class="about__images reveal delay-1">
+                    <!-- We use the same image for representation or CSS styled boxes if we don't have multiple -->
+                    <div class="about__img-wrapper glass-effect">
+                        <img src="assets/images/kec_campus.png" alt="Campus View" class="about__img">
+                        <div class="about__badge">
+                            <i class='bx bx-award'></i>
+                            <span>Top Ranked Engineering College</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Departments Section -->
+        <section class="departments section" id="departments">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__subtitle">Academics</span>
+                    <h2 class="section__title">Our <span class="text-gradient">Departments</span></h2>
+                    <p class="section__description">Choose from a diverse range of cutting-edge undergraduate and postgraduate programmes designed for the future.</p>
+                </div>
+
+                <div class="departments__container grid">
+                    
+                    <article class="department__card glass-card reveal">
+                        <div class="dept__icon-wrapper">
+                            <i class='bx bx-laptop dept__icon'></i>
+                        </div>
+                        <h3 class="dept__title">Computer Science & Engineering</h3>
+                        <p class="dept__description">Master algorithms, software development, and modern computing paradigms to lead the digital revolution.</p>
+                        <a href="#" class="dept__link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                        <div class="dept__hover-effect"></div>
+                    </article>
+
+                    <article class="department__card glass-card reveal delay-1">
+                        <div class="dept__icon-wrapper">
+                            <i class='bx bx-brain dept__icon'></i>
+                        </div>
+                        <h3 class="dept__title">Artificial Intelligence & ML</h3>
+                        <p class="dept__description">Dive into neural networks, deep learning, and intelligent systems shaping the future of technology.</p>
+                        <a href="#" class="dept__link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                        <div class="dept__hover-effect"></div>
+                    </article>
+
+                    <article class="department__card glass-card reveal delay-2">
+                        <div class="dept__icon-wrapper">
+                            <i class='bx bx-chip dept__icon'></i>
+                        </div>
+                        <h3 class="dept__title">Electronics & Communication</h3>
+                        <p class="dept__description">Design next-generation communication networks, VLSI, and embedded systems.</p>
+                        <a href="#" class="dept__link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                        <div class="dept__hover-effect"></div>
+                    </article>
+                    
+                    <article class="department__card glass-card reveal">
+                        <div class="dept__icon-wrapper">
+                            <i class='bx bx-bulb dept__icon'></i>
+                        </div>
+                        <h3 class="dept__title">Electrical & Electronics</h3>
+                        <p class="dept__description">Innovate in renewable energy, smart grids, and advanced electrical machinery.</p>
+                        <a href="#" class="dept__link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                        <div class="dept__hover-effect"></div>
+                    </article>
+
+                    <article class="department__card glass-card reveal delay-1">
+                        <div class="dept__icon-wrapper">
+                            <i class='bx bx-cog dept__icon'></i>
+                        </div>
+                        <h3 class="dept__title">Mechanical Engineering</h3>
+                        <p class="dept__description">Explore robotics, thermal sciences, and modern manufacturing techniques.</p>
+                        <a href="#" class="dept__link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                        <div class="dept__hover-effect"></div>
+                    </article>
+
+                    <article class="department__card glass-card reveal delay-2">
+                        <div class="dept__icon-wrapper">
+                            <i class='bx bx-buildings dept__icon'></i>
+                        </div>
+                        <h3 class="dept__title">Civil Engineering</h3>
+                        <p class="dept__description">Build sustainable infrastructure, smart cities, and modern structural designs.</p>
+                        <a href="#" class="dept__link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                        <div class="dept__hover-effect"></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta section">
+            <div class="cta__container container glass-card reveal">
+                <div class="cta__content">
+                    <h2 class="cta__title">Ready to Begin Your Journey?</h2>
+                    <p class="cta__description">Admissions are open for the upcoming academic year. Join a community of innovators and achievers.</p>
+                </div>
+                <div class="cta__buttons">
+                    <a href="#apply" class="btn btn--primary">Apply For Admission</a>
+                    <a href="#contact" class="btn btn--secondary">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">
+                    <img src="assets/images/kec_logo.png" alt="KEC Logo" class="footer__logo-img">
+                    KEC
+                </a>
+                <p class="footer__description">
+                    Kongu Engineering College <br>
+                    Perundurai, Erode - 638 060 <br>
+                    Tamil Nadu, India.
+                </p>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link"><i class='bx bxl-facebook'></i></a>
+                    <a href="#" class="footer__social-link"><i class='bx bxl-instagram'></i></a>
+                    <a href="#" class="footer__social-link"><i class='bx bxl-twitter'></i></a>
+                    <a href="#" class="footer__social-link"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">About College</a></li>
+                    <li><a href="#" class="footer__link">Departments</a></li>
+                    <li><a href="#" class="footer__link">Placements</a></li>
+                    <li><a href="#" class="footer__link">Research</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Admissions</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">UG Programmes</a></li>
+                    <li><a href="#" class="footer__link">PG Programmes</a></li>
+                    <li><a href="#" class="footer__link">Ph.D Programmes</a></li>
+                    <li><a href="#" class="footer__link">International Students</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Contact</h3>
+                <ul class="footer__links">
+                    <li class="footer__contact-item">
+                        <i class='bx bx-phone'></i> +91 424 2265555
+                    </li>
+                    <li class="footer__contact-item">
+                        <i class='bx bx-envelope'></i> principal@kongu.ac.in
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer__copy-container">
+            <p class="footer__copy">&#169; 2026 Kongu Engineering College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
